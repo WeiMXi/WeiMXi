@@ -1,0 +1,42 @@
+name: Update Oscilloscope Telemetry
+
+on:
+  schedule:
+    # 每天 UTC 00:30（北京时间 08:30）自动更新示波器波形与语言频谱
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-scope
+  cancel-in-progress: false
+
+jobs:
+  update-scope:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate assets/scope_profile.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: WeiMXi
+        run: python3 scripts/generate_scope.py
+
+      - name: Commit and push updated SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/scope_profile.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update oscilloscope telemetry"
+            git push
+          fi
