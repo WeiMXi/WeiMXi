@@ -1,6 +1,9 @@
 name: Update Oscilloscope Telemetry
 
 on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/update-scope.yml"]
   schedule:
     # 每天 UTC 00:30（北京时间 08:30）自动更新示波器波形与语言频谱
     - cron: "30 0 * * *"
@@ -18,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v5
