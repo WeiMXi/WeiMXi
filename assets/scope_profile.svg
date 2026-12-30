@@ -51,7 +51,7 @@
   <rect x="18" y="38" width="710" height="24" fill="#10151d"/>
   <rect x="26" y="43" width="46" height="15" rx="3" fill="#14532d"/>
   <text x="49" y="54" text-anchor="middle" fill="#4ade80" class="m" font-size="9.5" font-weight="700">Trig'd</text>
-  <text x="84" y="54" fill="#cbd5e1" class="m" font-size="10.5">M 5.2wk/div<tspan dx="10" fill="#475569">·</tspan><tspan dx="10">298 contrib/yr</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10">16 repos</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10" fill="#fde047">★34</tspan></text>
+  <text x="84" y="54" fill="#cbd5e1" class="m" font-size="10.5">M 5.2wk/div<tspan dx="10" fill="#475569">·</tspan><tspan dx="10">298 contrib/yr</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10">16 repos</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10" fill="#fde047">★35</tspan></text>
   <text x="720" y="54" text-anchor="end" fill="#fb923c" class="m" font-size="10">T → sts2-easytier-multiplaye</text>
 
   <!-- 10x8 Standard Graticule -->
