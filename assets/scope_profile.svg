@@ -51,7 +51,7 @@
   <rect x="18" y="38" width="710" height="24" fill="#10151d"/>
   <rect x="26" y="43" width="46" height="15" rx="3" fill="#14532d"/>
   <text x="49" y="54" text-anchor="middle" fill="#4ade80" class="m" font-size="9.5" font-weight="700">Trig'd</text>
-  <text x="84" y="54" fill="#cbd5e1" class="m" font-size="10.5">M 5.2wk/div<tspan dx="10" fill="#475569">·</tspan><tspan dx="10">298 contrib/yr</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10">16 repos</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10" fill="#fde047">★35</tspan></text>
+  <text x="84" y="54" fill="#cbd5e1" class="m" font-size="10.5">M 5.2wk/div<tspan dx="10" fill="#475569">·</tspan><tspan dx="10">299 contrib/yr</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10">16 repos</tspan><tspan dx="10" fill="#475569">·</tspan><tspan dx="10" fill="#fde047">★35</tspan></text>
   <text x="720" y="54" text-anchor="end" fill="#fb923c" class="m" font-size="10">T → sts2-easytier-multiplaye</text>
 
   <!-- 10x8 Standard Graticule -->
@@ -74,9 +74,9 @@
   <text x="34" y="84" fill="#e2e8f0" fill-opacity="0.22" class="m" font-size="11.5" font-weight="700">WeiMXi // LIVE</text>
 
   <!-- CH1: 52-Week Contribution Waveform -->
-  <path class="t1" fill="none" stroke="#facc15" stroke-width="2.1" stroke-linejoin="round" filter="url(#gY)" d="M26.0,174.0 L37.6,174.0 L49.1,174.0 L60.7,174.0 L72.3,174.0 L83.8,174.0 L95.4,174.0 L107.0,174.0 L118.5,169.8 L130.1,172.4 L141.7,174.0 L153.3,172.9 L164.8,172.4 L176.4,171.9 L188.0,174.0 L199.5,172.9 L211.1,172.9 L222.7,174.0 L234.2,174.0 L245.8,172.9 L257.4,174.0 L268.9,174.0 L280.5,174.0 L292.1,174.0 L303.6,174.0 L315.2,174.0 L326.8,174.0 L338.4,174.0 L349.9,173.5 L361.5,174.0 L373.1,174.0 L384.6,174.0 L396.2,174.0 L407.8,174.0 L419.3,174.0 L430.9,174.0 L442.5,172.9 L454.0,165.5 L465.6,174.0 L477.2,174.0 L488.7,174.0 L500.3,173.5 L511.9,174.0 L523.5,171.9 L535.0,173.5 L546.6,174.0 L558.2,174.0 L569.7,174.0 L581.3,135.8 L592.9,104.0 L604.4,169.2 L616.0,157.6"/>
+  <path class="t1" fill="none" stroke="#facc15" stroke-width="2.1" stroke-linejoin="round" filter="url(#gY)" d="M26.0,174.0 L37.6,174.0 L49.1,174.0 L60.7,174.0 L72.3,174.0 L83.8,174.0 L95.4,174.0 L107.0,174.0 L118.5,169.8 L130.1,172.4 L141.7,174.0 L153.3,172.9 L164.8,172.4 L176.4,171.9 L188.0,174.0 L199.5,172.9 L211.1,172.9 L222.7,174.0 L234.2,174.0 L245.8,172.9 L257.4,174.0 L268.9,174.0 L280.5,174.0 L292.1,174.0 L303.6,174.0 L315.2,174.0 L326.8,174.0 L338.4,174.0 L349.9,173.5 L361.5,174.0 L373.1,174.0 L384.6,174.0 L396.2,174.0 L407.8,174.0 L419.3,174.0 L430.9,174.0 L442.5,172.9 L454.0,165.5 L465.6,174.0 L477.2,174.0 L488.7,174.0 L500.3,173.5 L511.9,174.0 L523.5,171.9 L535.0,173.5 L546.6,174.0 L558.2,174.0 L569.7,174.0 L581.3,135.8 L592.9,104.0 L604.4,169.2 L616.0,157.0"/>
   <!-- CH2: Moving Average Envelope -->
-  <path class="t2" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.9" d="M26.0,174.0 L37.6,174.0 L49.1,174.0 L60.7,174.0 L72.3,174.0 L83.8,174.0 L95.4,173.2 L107.0,172.8 L118.5,172.8 L130.1,172.6 L141.7,172.3 L153.3,172.7 L164.8,173.0 L176.4,172.8 L188.0,172.8 L199.5,173.2 L211.1,173.6 L222.7,173.4 L234.2,173.6 L245.8,173.8 L257.4,173.8 L268.9,173.8 L280.5,174.0 L292.1,174.0 L303.6,174.0 L315.2,174.0 L326.8,173.9 L338.4,173.9 L349.9,173.9 L361.5,173.9 L373.1,173.9 L384.6,174.0 L396.2,174.0 L407.8,174.0 L419.3,173.8 L430.9,172.1 L442.5,172.1 L454.0,172.1 L465.6,172.1 L477.2,172.2 L488.7,173.9 L500.3,173.5 L511.9,173.4 L523.5,173.4 L535.0,173.5 L546.6,173.5 L558.2,166.3 L569.7,152.4 L581.3,151.4 L592.9,148.1 L604.4,141.7 L616.0,143.6"/>
+  <path class="t2" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="round" stroke-opacity="0.9" d="M26.0,174.0 L37.6,174.0 L49.1,174.0 L60.7,174.0 L72.3,174.0 L83.8,174.0 L95.4,173.2 L107.0,172.8 L118.5,172.8 L130.1,172.6 L141.7,172.3 L153.3,172.7 L164.8,173.0 L176.4,172.8 L188.0,172.8 L199.5,173.2 L211.1,173.6 L222.7,173.4 L234.2,173.6 L245.8,173.8 L257.4,173.8 L268.9,173.8 L280.5,174.0 L292.1,174.0 L303.6,174.0 L315.2,174.0 L326.8,173.9 L338.4,173.9 L349.9,173.9 L361.5,173.9 L373.1,173.9 L384.6,174.0 L396.2,174.0 L407.8,174.0 L419.3,173.8 L430.9,172.1 L442.5,172.1 L454.0,172.1 L465.6,172.1 L477.2,172.2 L488.7,173.9 L500.3,173.5 L511.9,173.4 L523.5,173.4 L535.0,173.5 L546.6,173.5 L558.2,166.3 L569.7,152.4 L581.3,151.4 L592.9,148.0 L604.4,141.5 L616.0,143.4"/>
   <!-- Peak Trigger Cursor (downward Tektronix marker) -->
   <polygon points="587.9,68 597.9,68 592.9,75" fill="#fb923c"/>
 
@@ -94,7 +94,7 @@
     <rect x="624" y="122" width="98" height="44" rx="3" fill="#0f172a" stroke="#334155"/>
     <rect x="624" y="122" width="3" height="44" fill="#38bdf8"/>
     <text x="633" y="137" fill="#94a3b8" font-size="8.5">CH2 · 5W AVG</text>
-    <text x="633" y="154" fill="#f8fafc" font-size="10.5" font-weight="700">48.8 / wk</text>
+    <text x="633" y="154" fill="#f8fafc" font-size="10.5" font-weight="700">49.0 / wk</text>
 
     <rect x="624" y="174" width="98" height="44" rx="3" fill="#0f172a" stroke="#334155"/>
     <rect x="624" y="174" width="3" height="44" fill="#e879f9"/>
@@ -104,7 +104,7 @@
     <rect x="624" y="226" width="98" height="44" rx="3" fill="#0f172a" stroke="#334155"/>
     <rect x="624" y="226" width="3" height="44" fill="#4ade80"/>
     <text x="633" y="241" fill="#94a3b8" font-size="8.5">RATE · 1YR</text>
-    <text x="633" y="258" fill="#f8fafc" font-size="10.5" font-weight="700">298 Contribs</text>
+    <text x="633" y="258" fill="#f8fafc" font-size="10.5" font-weight="700">299 Contribs</text>
   </g>
 
   <!-- Bottom OSD -->
@@ -117,7 +117,7 @@
     <rect x="362" y="291" width="180" height="16" rx="3" fill="#0b0f17" stroke="#e879f9"/>
     <text x="371" y="303" fill="#f5d0fe">M FFT: C# 35%</text>
     <rect x="550" y="291" width="172" height="16" rx="3" fill="#0b0f17" stroke="#fb923c"/>
-    <text x="559" y="303" fill="#fed7aa">T Push ↑ Dec 29</text>
+    <text x="559" y="303" fill="#fed7aa">T Push ↑ Dec 30</text>
   </g>
 
   <!-- Hardware Knobs & BNC Ports -->
